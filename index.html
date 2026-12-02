@@ -315,6 +315,30 @@ main { padding-bottom: calc(96px + env(safe-area-inset-bottom, 0px)); }
   background: rgba(255,255,255,0.07);
 }
 .hero-pill.accent { border-color: #FFB300; color: #FFB300; }
+.hero-watch {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  align-self: flex-start;
+  margin-bottom: 20px;
+  padding: 10px 18px 10px 14px;
+  border-radius: 100px;
+  border: 1px solid rgba(255,179,0,0.55);
+  background: rgba(255,179,0,0.14);
+  color: #FFD37A;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  transition: background 0.2s, transform 0.2s, border-color 0.2s;
+}
+.hero-watch:hover { background: rgba(255,179,0,0.22); border-color: rgba(255,179,0,0.8); }
+.hero-watch:active { transform: scale(0.97); }
+.hero-watch .hw-play { font-size: 22px; color: #FFB300; }
+.hero-watch .hw-arrow { font-size: 16px; opacity: 0.7; transition: transform 0.2s; }
+.hero-watch:hover .hw-arrow { transform: translateX(3px); }
 .hero-scroll-caret {
   display: flex;
   justify-content: center;
@@ -2243,7 +2267,12 @@ main { padding-bottom: calc(96px + env(safe-area-inset-bottom, 0px)); }
         <div class="hero-eyebrow fade-up">Greece 2026 &nbsp;&middot;&nbsp; T&amp;T Expedition</div>
         <div class="hero-h1 fade-up delay-1">Aegean Sea<br><em>Adventure</em></div>
         <div class="hero-tagline fade-up delay-2">July 8–18, 2026 &nbsp;&middot;&nbsp; Athens → Greek Islands</div>
-        <div class="hero-meta-row fade-up delay-3">
+        <a class="hero-watch fade-up delay-3" href="https://photos.app.goo.gl/sH2wjmyMuep2M3dT7" target="_blank" rel="noopener">
+          <span class="material-symbols-rounded hw-play">play_circle</span>
+          <span>Watch the Recap</span>
+          <span class="material-symbols-rounded hw-arrow">arrow_outward</span>
+        </a>
+        <div class="hero-meta-row fade-up delay-4">
           <span class="hero-pill accent" id="heroCountdownPill">— days away</span>
         </div>
         <div class="hero-scroll-caret fade-up delay-4">
